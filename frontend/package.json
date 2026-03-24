@@ -1,0 +1,13 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Frontend for full stack app",
+  "main": "index.js",
+  "scripts": {
+    "start": "python -m http.server 3000 --directory public",
+    "dev": "python -m http.server 3000 --directory public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

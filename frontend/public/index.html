@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Sync Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📅 Event Sync Service</h1>
+      <p class="subtitle">Unified CRM & Calendar Meeting View</p>
+    </header>
+
+    <div class="stats-panel" id="stats">
+      <div class="stat-card">
+        <div class="stat-value" id="total-meetings">-</div>
+        <div class="stat-label">Total Meetings</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="matched-pairs">-</div>
+        <div class="stat-label">Matched Pairs</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="conflicts">-</div>
+        <div class="stat-label">Conflicts Detected</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="🔍 Search meetings..." class="search-box">
+      <select id="filterSelect" class="filter-select">
+        <option value="">All Meetings</option>
+        <option value="both">Matched (Both Sources)</option>
+        <option value="crm">CRM Only</option>
+        <option value="calendar">Calendar Only</option>
+        <option value="conflicts">Has Conflicts</option>
+      </select>
+    </div>
+
+    <div id="meetings-container" class="meetings-list">
+      <div class="loading">Loading meetings...</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
